@@ -1,0 +1,3 @@
+{"op":"c","after":{"order_id":"o1","status":"created","amount":20}}
+{"op":"u","before":{"order_id":"o1","status":"created","amount":20},"after":{"order_id":"o1","status":"paid","amount":20}}
+{"op":"c","after":{"order_id":"o2","status":"created","amount":10}}
